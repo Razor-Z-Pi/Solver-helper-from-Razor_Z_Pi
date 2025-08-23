@@ -7,5 +7,5 @@ Let's play! You have to return which player won! In case of a draw return <b>Dra
 "paper", "paper" --> "Draw!"
 ```
 <div align="center">
-  <img src="https://github.com/Razor-Z-Pi/Solver-helper-from-Razor_Z_Pi/blob/master/Rock Paper Scissors!/game.png" width="600" height="300"/>
+  <img src="https://github.com/Razor-Z-Pi/Solver-helper-from-Razor_Z_Pi/blob/master/php/Rock%20Paper%20Scissors!/game.png" width="600" height="300"/>
 </div>
